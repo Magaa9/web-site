@@ -1,0 +1,188 @@
+/* ===== GENERAL ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ===== HEADER ===== */
+header {
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-weight: 700;
+  font-size: 22px;
+  color: #222;
+}
+nav ul {
+  display: flex;
+  list-style: none;
+}
+nav ul li {
+  margin-left: 25px;
+}
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s;
+}
+nav ul li a:hover {
+  color: #0eb582;
+}
+.social a {
+  margin-left: 10px;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+/* ===== CATEGORIES ===== */
+.categories {
+  text-align: center;
+  padding: 60px 20px;
+  background: #fff;
+}
+.categories h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+.category-items {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+.cat {
+  background: #f2f2f2;
+  padding: 10px 25px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.cat:hover {
+  background: #0eb582;
+  color: #fff;
+}
+.view-all {
+  display: inline-block;
+  margin-top: 10px;
+  color: #0eb582;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* ===== RECIPES ===== */
+.recipes {
+  text-align: center;
+  padding: 60px 20px;
+}
+.recipes h2 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+.recipes p {
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto 40px;
+}
+.recipe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  justify-content: center;
+}
+.card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+.card h3 {
+  font-size: 18px;
+  margin: 15px;
+}
+.card p {
+  color: #888;
+  font-size: 14px;
+  margin: 0 15px 20px;
+}
+
+/* ===== SUBSCRIBE ===== */
+.subscribe {
+  background: #e7f8f2;
+  text-align: center;
+  padding: 70px 20px;
+}
+.subscribe h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+.subscribe p {
+  color: #666;
+  margin-bottom: 25px;
+}
+.subscribe form {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.subscribe input {
+  padding: 12px 20px;
+  border: 1px solid #ccc;
+  border-radius: 25px;
+  width: 250px;
+}
+.subscribe button {
+  padding: 12px 25px;
+  border: none;
+  background: #0eb582;
+  color: white;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.subscribe button:hover {
+  background: #09936b;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: #fff;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  color: #555;
+  border-top: 1px solid #eee;
+}
